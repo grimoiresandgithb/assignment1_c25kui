@@ -6,7 +6,11 @@
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "myapp",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "light",
+    "androidStatusBar": {
+      "backgroundColor": "#1d1e22",
+      "barStyle": "light-content"
+    },
     "ios": {
       "icon": "./assets/expo.icon"
     },
